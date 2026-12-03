@@ -6,7 +6,7 @@ Cartão de visitas responsivo, publicado no GitHub Pages.
 
 ## Conteúdo
 
-- WhatsApp das secretárias Carla e Myllena
+- WhatsApp das secretárias Carla e do Sálus Clinic
 - Instagram, localização e contato em vCard
 - Compartilhamento nativo, WhatsApp e cópia do link
 
